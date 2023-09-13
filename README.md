@@ -1,2 +1,2 @@
 # Y
-Digital Plugins 
+Proudly Digital
